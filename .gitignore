@@ -1,0 +1,40 @@
+# OpinionAnalysis-AIAgent
+# 智舆通 — 智能舆情分析决策系统
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Docker
+docker/volumes/
+
+# Data
+data/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
